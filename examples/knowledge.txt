@@ -1,0 +1,2 @@
+Python dictionaries implement hash tables. A heap supports priority queue operations.
+BM25 is a lexical retrieval method using term frequency and inverse document frequency.

@@ -1,0 +1,32 @@
+{
+  "bm25": {
+    "recall_at_5": 1,
+    "mrr_at_5": 1.0,
+    "p50_ms": 2.826876500002129,
+    "p95_ms": 3.3646807500048226,
+    "python_peak_kib": 172.56640625
+  },
+  "vector": {
+    "recall_at_5": 0.97,
+    "mrr_at_5": 0.668,
+    "p50_ms": 1.6725605000047494,
+    "p95_ms": 2.0950039999952708,
+    "python_peak_kib": 52.4072265625
+  },
+  "hybrid": {
+    "recall_at_5": 1,
+    "mrr_at_5": 1.0,
+    "p50_ms": 4.425066499997854,
+    "p95_ms": 5.53581984999738,
+    "python_peak_kib": 107.62109375
+  },
+  "hybrid_cached": {
+    "recall_at_5": 1,
+    "mrr_at_5": 1.0,
+    "p50_ms": 0.005753999992919034,
+    "p95_ms": 0.008020049995138834,
+    "python_peak_kib": 6.90625
+  },
+  "scope": "1000 synthetic chunks, 100 exact-identifier queries; warm cache benchmark; Python allocations only, excludes native arrays and index construction",
+  "vector_matrix_bytes": 2048000
+}
